@@ -1,0 +1,175 @@
+{
+  "title": "Registro presenze del laboratorio didattico",
+  "description": "Gestione delle presenze, degli orari e delle attività svolte nel laboratorio immaginario Lumo.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "presenze-laboratorio",
+      "title": "Presenze",
+      "description": "Registro giornaliero delle entrate, delle uscite e delle attività svolte dai partecipanti.",
+      "metrics": [
+        {
+          "label": "Presenze registrate",
+          "value": "8"
+        },
+        {
+          "label": "In sede",
+          "value": "2"
+        },
+        {
+          "label": "Uscite completate",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Partecipante",
+        "Data",
+        "Entrata",
+        "Uscita",
+        "Attività"
+      ],
+      "rows": [
+        [
+          "Nubi-01",
+          "12/05/2025",
+          "09:00",
+          "11:30",
+          "Esperimenti di carta"
+        ],
+        [
+          "Vela-02",
+          "12/05/2025",
+          "09:05",
+          "12:00",
+          "Modelli geometrici"
+        ],
+        [
+          "Lumo-03",
+          "12/05/2025",
+          "09:10",
+          "—",
+          "Osservazioni botaniche"
+        ],
+        [
+          "Nubi-04",
+          "12/05/2025",
+          "09:15",
+          "12:15",
+          "Circuiti di luce"
+        ],
+        [
+          "Vela-05",
+          "12/05/2025",
+          "09:20",
+          "—",
+          "Disegno tecnico"
+        ],
+        [
+          "Lumo-06",
+          "12/05/2025",
+          "09:25",
+          "12:30",
+          "Piccole costruzioni"
+        ],
+        [
+          "Nubi-07",
+          "12/05/2025",
+          "09:30",
+          "12:45",
+          "Esperimenti di carta"
+        ],
+        [
+          "Vela-08",
+          "12/05/2025",
+          "09:35",
+          "13:00",
+          "Osservazioni botaniche"
+        ]
+      ],
+      "form": [
+        "Partecipante",
+        "Data",
+        "Entrata",
+        "Uscita",
+        "Attività"
+      ]
+    },
+    {
+      "id": "attivita-svolte",
+      "title": "Attività svolte",
+      "description": "Elenco delle attività registrate nelle sessioni del laboratorio.",
+      "metrics": [
+        {
+          "label": "Attività registrate",
+          "value": "6"
+        },
+        {
+          "label": "Sessioni mattutine",
+          "value": "4"
+        },
+        {
+          "label": "Sessioni pomeridiane",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Attività",
+        "Data",
+        "Fascia oraria",
+        "Partecipanti",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Esperimenti di carta",
+          "12/05/2025",
+          "Mattina",
+          "Nubi-01, Nubi-07",
+          "Completata"
+        ],
+        [
+          "Modelli geometrici",
+          "12/05/2025",
+          "Mattina",
+          "Vela-02",
+          "Completata"
+        ],
+        [
+          "Osservazioni botaniche",
+          "12/05/2025",
+          "Mattina",
+          "Lumo-03, Vela-08",
+          "In corso"
+        ],
+        [
+          "Circuiti di luce",
+          "12/05/2025",
+          "Mattina",
+          "Nubi-04",
+          "Completata"
+        ],
+        [
+          "Disegno tecnico",
+          "12/05/2025",
+          "Mattina",
+          "Vela-05",
+          "In corso"
+        ],
+        [
+          "Piccole costruzioni",
+          "12/05/2025",
+          "Mattina",
+          "Lumo-06",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Attività",
+        "Data",
+        "Fascia oraria",
+        "Partecipanti",
+        "Esito"
+      ]
+    }
+  ]
+}
